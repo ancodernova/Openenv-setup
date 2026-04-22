@@ -1,0 +1,123 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+openenv-env/
+venv/
+.env/
+.env.*
+
+# =========================
+
+# Distribution / packaging
+
+# =========================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+
+# Logs & runtime files
+
+# =========================
+
+*.log
+logs/
+outputs/
+outputs/logs/
+outputs/evals/
+
+# =========================
+
+# IDE / Editor
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# OS files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Docker
+
+# =========================
+
+*.tar
+*.gz
+
+# =========================
+
+# Jupyter (if used)
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Environment variables
+
+# =========================
+
+.env.local
+.env.dev
+.env.prod
+
+# =========================
+
+# OpenEnv specific
+
+# =========================
+
+openenv.yaml.local
+*.sqlite3
+
+# =========================
+
+# Test / coverage
+
+# =========================
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.bak
+*.tmp
+# OpenEnv Echo Environment (installed via pip / HF)
+
+echo_env/
+echo_env-*/
+*.egg-info/
+
+# If installed editable or cloned locally
+
+envs/echo_env/
